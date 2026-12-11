@@ -7,25 +7,37 @@
     <link rel="stylesheet" href="popup.css">
   </head>
   <body>
-    <h1>&udm=14</h1>
+    <header>
+      <h1>&udm=14</h1>
+      <input type="checkbox" class="cog no-transition" id="settings" title="Show more settings" aria-label="Show more settings">
+    </header>
     <div class="option">
+      <label for="toggler" title="Open Google searches in the Web tab">web</label>
       <label class="switch no-transition">
         <input type="checkbox" id="toggler" aria-label="Enable udm=14">
         <span class="slider"></span>
       </label>
-      <input type="checkbox" class="cog no-transition" id="settings" title="Show more settings" aria-label="Show more settings">
     </div>
     <div class="option">
-      <span title="Attempts to remove as many AI features as possible">purge ai</span>
-      <input type="checkbox" class="check no-transition" id="purge-ai" aria-label="Remove as many AI features as possible">
+      <label for="purge-ai" title="Attempts to remove as many AI features as possible">purge ai</label>
+      <label class="switch no-transition">
+        <input type="checkbox" id="purge-ai" aria-label="Remove as many AI features as possible">
+        <span class="slider"></span>
+      </label>
     </div>
     <div class="option extra" hidden>
-      <span title="Append -ai to searches to potentially remove AI results">-ai</span>
-      <input type="checkbox" class="check no-transition" id="minus-ai" aria-label="Append -ai to searches">
+      <label for="minus-ai" title="Append -ai to searches to potentially remove AI results">-ai</label>
+      <label class="switch no-transition">
+        <input type="checkbox" id="minus-ai" aria-label="Append -ai to searches">
+        <span class="slider"></span>
+      </label>
     </div>
     <div class="option extra" hidden>
-      <span title="Removes the All tab from searches">all tab</span>
-      <input type="checkbox" class="check no-transition" id="all-tab" aria-label="Remove the All tab">
+      <label for="all-tab" title="Removes the All tab from searches">all tab</label>
+      <label class="switch no-transition">
+        <input type="checkbox" id="all-tab" aria-label="Remove the All tab">
+        <span class="slider"></span>
+      </label>
     </div>
     <script src="popup.js"></script>
   </body>
