@@ -1,2 +1,2 @@
 # Forks
-Clean uniform design: https://github.com/camilleislasse/-udm-14-Chrome-Rewrite
+Clean uniform redesign: https://github.com/camilleislasse/-udm-14-Chrome-Rewrite
